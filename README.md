@@ -13,6 +13,7 @@ A Python-based network scanner that performs host discovery and port scanning on
 ## Requirements
 
 - Python 3.8+
+- Scapy — used for crafting and sending raw ICMP packets during host discovery
 - [Npcap](https://npcap.com) (Windows only — required for raw packet sending)
 
 Install dependencies:
